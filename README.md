@@ -7,7 +7,7 @@ An end-to-end Python project that compares a physics-informed machine-learning a
 The central model describes displacement \(x(t)\) for a mass-spring-damper system:
 
 \[
-m$\d$dot{x}$+c$\dot{x}$+kx=0
+m$\ddot{x}$+c\dot{x}$+kx=0
 \$]
 
 The notebook covers:
